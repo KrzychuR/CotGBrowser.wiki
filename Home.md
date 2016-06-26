@@ -17,3 +17,5 @@ Some of functionalites (mentioned below) are implementet partially
 * Windows 7 or never (basically .NET 4.5 is required)
 
 ## Installation
+
+* [Newest release](https://github.com/KrzychuR/CotGBrowser/releases)
