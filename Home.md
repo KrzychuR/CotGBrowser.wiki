@@ -4,7 +4,7 @@
 
 CotGBrowser is a dedicated webbrowser based on [Chromium engine](https://www.chromium.org/), optimized to use with [Crown Of The Gods](https://www.crownofthegods.com) game.
 
-* [[Screenshots]][screenshots]
+* [[Screenshots|screenshots]]
 
 ## Important functions
 
