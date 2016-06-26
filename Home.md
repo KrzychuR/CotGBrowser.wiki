@@ -1,1 +1,19 @@
-Welcome to the CotGBrowser wiki!
+# Welcome to the CotGBrowser wiki!
+
+## About
+
+CotGBrowser is a dedicated webbrowser optimized to use with Crown Of The Gods game.
+
+## Important functions
+
+Some of functionalites (mentioned below) are implementet partially
+
+* Rankings history (with charts)
+* Better raid reports view 
+* Multiple chat windows, undocked from game window
+
+## Requirements
+
+* Windows 7 or never (basically .NET 4.5 is required)
+
+## Installation
