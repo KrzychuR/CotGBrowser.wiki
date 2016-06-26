@@ -1,3 +1,3 @@
-Hmm
+# Rankings history
 
-[[!screen1.jpg]]
+[[CotGBrowser/images/screenshots/rankings-score.png]]
